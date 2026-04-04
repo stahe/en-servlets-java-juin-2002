@@ -1012,17 +1012,17 @@
 
 
 
-<p><a id="toc15894472"></a>
-<a id="toc14442283"></a></p>
+<p><a id="toc14442283"></a>
+<a id="toc15894472"></a></p>
 <h1 id="3-introduction-to-java-servlets-and-jsp-pages">3. Introduction to Java Servlets and JSP Pages</h1>
 <p>This chapter contains various examples of servlets and JSP pages. They have been tested with the Tomcat server, which runs on port 8080. By following the links on the home page, you can access examples of servlets and JSP pages. Most of the examples below are taken from Tomcat’s examples. To test them, simply start Tomcat, enter the URL <em>http://localhost:8080</em> in a browser, and follow the servlet link.</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000F80000012452CB45B2.png" style="display:inline-block; margin:4px;width:6.562cm;height:7.726cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F80000012452CB45B2.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001760000012CE0C5C532.png" style="display:inline-block; margin:4px;width:9.895cm;height:7.938cm;" class="odt-zoomable" data-zoom-src="images/10000000000001760000012CE0C5C532.png" /></td></tr></table>
 
-<p><a id="toc15894473"></a>
-<a id="toc14442284"></a></p>
+<p><a id="toc14442284"></a>
+<a id="toc15894473"></a></p>
 <h2 id="31-java-servlets">3.1. Java Servlets</h2>
-<p><a id="toc15894474"></a>
-<a id="toc14442285"></a></p>
+<p><a id="toc14442285"></a>
+<a id="toc15894474"></a></p>
 <h3 id="311-sending-html-content-to-a-web-client">3.1.1. Sending HTML Content to a Web Client</h3>
 <p>Let’s examine the <em>Hello World</em> example above. The servlet is as follows: </p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-java">
@@ -1126,8 +1126,8 @@
 <a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>        out.println(&quot;<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>&quot;);
 <a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>        out.println(&quot;<span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>&quot;);
 </code></pre></div>
-<p><a id="toc15894475"></a>
-<a id="toc14442286"></a></p>
+<p><a id="toc14442286"></a>
+<a id="toc15894475"></a></p>
 <h3 id="312-retrieving-parameters-sent-by-a-web-client">3.1.2. Retrieving parameters sent by a web client</h3>
 <p>The following example shows how a servlet can retrieve parameters sent by the web client. An input form:</p>
 <p><img src="images/10000000000001B1000000CBB04FD046.png" style="width:11.456cm;height:5.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B1000000CBB04FD046.png" /></p>
@@ -1220,8 +1220,8 @@
 <span class="odt-code-line">    }</span>
 </code></pre></div>
 
-<p><a id="toc15894476"></a>
-<a id="toc14442287"></a></p>
+<p><a id="toc14442287"></a>
+<a id="toc15894476"></a></p>
 <h3 id="313-retrieving-http-headers-sent-by-a-web-client">3.1.3. Retrieving HTTP headers sent by a web client</h3>
 <p>The following servlet demonstrates how to retrieve the HTTP headers sent by the web client:</p>
 <p><img src="images/10000000000002FF000001257963DFA3.png" style="width:15.995cm;height:6.112cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002FF000001257963DFA3.png" /></p>
@@ -1285,8 +1285,8 @@
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">The connection mode requested by the browser. <i>Keep-alive </i>means that the server should not close the connection after serving the requested page to the browser. If the browser discovers that the received page contains links to images, for example, it can make new requests to the server to retrieve them without needing to establish a new connection. The browser will then take the initiative to close the connection once it has received all the elements of the page.</div></td></tr></table>
 
-<p><a id="toc15894477"></a>
-<a id="toc14442288"></a></p>
+<p><a id="toc14442288"></a>
+<a id="toc15894477"></a></p>
 <h3 id="314-retrieving-environment-information">3.1.4. Retrieving Environment Information</h3>
 <p>The following servlet demonstrates how to access the servlet’s runtime environment information. Some of this information is sent as HTTP headers by the browser and can therefore be retrieved using the previous method.</p>
 <p><img src="images/1000000000000179000000C49D90F378.png" style="width:9.975cm;height:5.186cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000179000000C49D90F378.png" /></p>
@@ -1365,8 +1365,8 @@
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">The URI requested by the browser. Corresponds to the part of the URL following the <i>host:port </i>identifier in<i> http://hote:port/URI</i></div></td></tr></table>
 
-<p><a id="toc15894478"></a>
-<a id="toc14442289"></a></p>
+<p><a id="toc14442289"></a>
+<a id="toc15894478"></a></p>
 <h3 id="315-create-a-servlet-with-jbuilder-deploy-it-with-tomcat">3.1.5. Create a servlet with JBuilder, deploy it with Tomcat</h3>
 <p>We will now describe how to create and run a Java servlet. We will use two tools: JBuilder to compile the servlet and Tomcat to run it. Tomcat alone might suffice. However, it offers limited debugging capabilities. We will revisit the example developed previously that displays the parameters received by the server. The servlet first sends the following input form:</p>
 <p><img src="images/10000000000001B1000000CBB04FD046.png" style="width:11.456cm;height:5.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B1000000CBB04FD046.png" /></p>
@@ -2114,14 +2114,14 @@
 <p>We get the following new response:</p>
 <p><img src="images/1000000000000381000000F5040F42D3.png" style="width:17.992cm;height:4.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000381000000F5040F42D3.png" /></p>
 <p>Note the HTTP headers <em><code>content-type</code></em> and <em><code>content-length</code></em>, which are characteristic of a POST request. Additionally, note that the form values no longer appear in the browser&#x27;s <em>Address</em> field.</p>
-<p><a id="toc15894480"></a>
-<a id="toc14442290"></a></p>
+<p><a id="toc14442290"></a>
+<a id="toc15894480"></a></p>
 <h2 id="32-jsp-pages">3.2. JSP Pages</h2>
 <p>JSP (Java Server Pages) are another way to write web server applications. In fact, these JSP pages are translated into servlets before being executed, so we are essentially dealing with servlet technology. JSP pages allow for a clearer highlighting of the structure of the generated HTML pages. Below are some examples, some of which can be accessed by following the JSP link on the Tomcat homepage:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000010300000123FC3DA868.png" style="display:inline-block; margin:4px;width:6.853cm;height:7.699cm;" class="odt-zoomable" data-zoom-src="images/100000000000010300000123FC3DA868.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000147000000FFAEBC3137.png" style="display:inline-block; margin:4px;width:8.652cm;height:6.747cm;" class="odt-zoomable" data-zoom-src="images/1000000000000147000000FFAEBC3137.png" /></td></tr></table>
 
-<p><a id="toc15894481"></a>
-<a id="toc14442291"></a></p>
+<p><a id="toc14442291"></a>
+<a id="toc15894481"></a></p>
 <h3 id="321-retrieving-environment-information">3.2.1. Retrieving Environment Information</h3>
 <p>Here we revisit an example previously covered with a servlet: displaying a servlet’s environment variables. This is the <em>“snoop”</em> example from the JSP examples:</p>
 <p><img src="images/1000000000000151000001804AB66576.png" style="width:8.916cm;height:10.16cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000151000001804AB66576.png" /></p>
@@ -2183,8 +2183,8 @@
   </li>
 </ul>
 
-<p><a id="toc15894482"></a>
-<a id="toc14442292"></a></p>
+<p><a id="toc14442292"></a>
+<a id="toc15894482"></a></p>
 <h3 id="322-retrieving-parameters-sent-by-the-web-client">3.2.2. Retrieving parameters sent by the web client</h3>
 <p>Here we revisit the example we previously studied with a servlet. A form is presented to the browser:</p>
 <p><img src="images/10000000000001CF000000CF15870FE8.png" style="width:12.25cm;height:5.477cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CF000000CF15870FE8.png" /></p>
@@ -2246,8 +2246,8 @@
   </li>
 </ul>
 
-<p><a id="toc15894483"></a>
-<a id="toc14442293"></a></p>
+<p><a id="toc14442293"></a>
+<a id="toc15894483"></a></p>
 <h3 id="323-jsp-tags">3.2.3. JSP Tags</h3>
 <p>Here is a list of tags you might encounter in a JSP page and their meanings.</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>tag</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>Meaning</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
@@ -2271,8 +2271,8 @@
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">sets attributes for the JSP page. For example:</div><div style="margin:0 0 0.5em 0"><i>import=&quot;java.util.*,java.sql.*&quot; </i>to specify the libraries required by the JSP page</div><div style="margin:0 0 0.5em 0"><i>extends=&quot;aParentClass&quot; </i>to have the JSP page inherit from another class</div></td></tr></table>
 
-<p><a id="toc15894484"></a>
-<a id="toc14442294"></a></p>
+<p><a id="toc14442294"></a>
+<a id="toc15894484"></a></p>
 <h3 id="324-jsp-implicit-objects">3.2.4. JSP Implicit Objects</h3>
 <p>In the previous examples, we encountered two undeclared objects: <em>request</em> and <em>out</em>. These are two of the objects that are automatically defined in the servlet into which the JSP page is converted. They are called implicit or predefined objects. There are others, but these are the most commonly used along with the <em>response</em> object:</p>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>object</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>meaning</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
@@ -2286,8 +2286,8 @@
 </code></pre></div>
 </div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">the output stream that allows us to send HTML code to the client (<i>print</i>, <i>println</i>)</div></td></tr></table>
 
-<p><a id="toc15894485"></a>
-<a id="toc14442295"></a></p>
+<p><a id="toc14442295"></a>
+<a id="toc15894485"></a></p>
 <h3 id="325-converting-a-jsp-page-into-a-servlet">3.2.5. Converting a JSP page into a servlet</h3>
 <p>Let’s revisit the JSP code from <em>myRequestParamExample.jsp</em>:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
@@ -2460,8 +2460,8 @@
   </li>
 </ul>
 
-<p><a id="toc15894486"></a>
-<a id="toc14442296"></a></p>
+<p><a id="toc14442296"></a>
+<a id="toc15894486"></a></p>
 <h3 id="326-methods-and-global-variables-of-a-jsp-page">3.2.6. Methods and global variables of a JSP page</h3>
 <p>Consider the following JSP page:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
@@ -3714,11 +3714,11 @@
 </code></pre></div>
 <p>This HTML document was generated by the JSP page <em>liste.jsp</em>. We can see that the <em>title</em>, <em>values</em>, and <em>URLservlet</em> attributes were successfully retrieved.</p>
 <p>To conclude on the collaboration between servlets and JSP pages, we observe that the JSP pages here are very short and lack Java code that does not directly contribute to creating the HTML response. The structure of the generated documents is thus more visible.</p>
-<p><a id="toc15894489"></a>
-<a id="toc14442297"></a></p>
+<p><a id="toc14442297"></a>
+<a id="toc15894489"></a></p>
 <h2 id="34-lifecycle-of-servlets-and-jsp-pages">3.4. Lifecycle of Servlets and JSP Pages</h2>
-<p><a id="toc15894490"></a>
-<a id="toc14442298"></a></p>
+<p><a id="toc14442298"></a>
+<a id="toc15894490"></a></p>
 <h3 id="341-the-lifecycle">3.4.1. The Lifecycle</h3>
 <p>Here we focus on the servlet lifecycle. The lifecycle of JSP pages follows from this. Consider a servlet being called for the first time. A class instance is then created by the web server and loaded into memory. It will then serve the request. Once this is done, the servlet is not unloaded from memory. It remains there to serve other requests in order to optimize server response times. It will be unloaded when a sufficiently long period of time has passed without it serving any new requests. This time is generally configurable within the web server.</p>
 <p>While in memory, the servlet can handle multiple requests simultaneously. The web server creates one thread per request, all of which use the same servlet instance:</p>
@@ -3784,8 +3784,8 @@
 </code></pre></div>
 
 <p>In these methods, you can, for example, close database connections that were opened in the corresponding <em>init</em> methods.</p>
-<p><a id="toc15894491"></a>
-<a id="toc14442299"></a></p>
+<p><a id="toc14442299"></a>
+<a id="toc15894491"></a></p>
 <h3 id="342-synchronizing-requests-to-a-servlet">3.4.2. Synchronizing Requests to a Servlet</h3>
 <p>Let’s return to the previous JSP page that increments a counter and returns it to the web client. Suppose there are two simultaneous requests. Two threads are then created to execute them; these threads will use the same servlet instance, and thus the same counter. Recall the code that increments the counter:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
